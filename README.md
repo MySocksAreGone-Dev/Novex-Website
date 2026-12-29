@@ -18,7 +18,7 @@ Edit `site.config.mjs` to set the current version and public GitHub release URLs
 
 ## Downloads
 
-Novex 1.0.0 provides a Windows 10/11 x64 installer and an x86_64 RPM for Fedora 44 and compatible RPM based distributions. The current interface graphic is an illustration, not a live launcher capture.
+Novex 1.0.0 provides a Windows 10/11 x64 installer and an x86_64 RPM for Fedora 44 and compatible RPM based distributions. Website screenshots are real captures from Novex 1.0.0, taken with a clean profile while signed out of Minecraft. The Modrinth modpack browsing screen is the live launcher UI; sections that require an instance show the genuine empty state.
 
 ## Deployment
 
